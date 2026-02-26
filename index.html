@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevTracker Lite</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>DevTracker</h1>
+    <p class="day" id="dayName"></p>
+  </header>
+
+  <section class="progress-section">
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-text" id="progressText">0/0 concluídas</div>
+  </section>
+
+  <section class="tasks" id="taskList"></section>
+
+  <button class="theme-toggle" onclick="toggleTheme()">
+    Alternar Tema
+  </button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
